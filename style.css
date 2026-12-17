@@ -1,0 +1,47 @@
+.logo{
+    display: flex;
+    flex-direction: row;
+}
+body{
+    background-color:  hsl(228, 99%, 58%);
+    color:  hsl(0, 0%, 100%);
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 32px;
+    padding-right: 24px;
+    align-content: center;
+    align-items: center;
+    border-bottom: 1px solid hsl(220, 100%, 64%) ;
+}
+.menu{
+    position:relative;
+            color: white;
+            cursor: pointer;
+}
+.dropdown{
+    display: none;
+    position: absolute;
+            top: 100%;
+            right: 0;
+            min-width: 160px;
+            background: rgba(8, 167, 192, 0.888);
+            box-shadow: 0 4px 8px rgba(6, 101, 218, 0.799);
+            border-radius: 4px;
+}
+.dropdown a {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .dropdown a:hover {
+            background: #9cc6e8c0;
+        }
+
+        .menu:hover .dropdown {
+            display: block;
+        }
